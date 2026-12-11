@@ -61,34 +61,40 @@ const serviceCategories = [
 
 export default function ServicosPage() {
   return (
-    <div className="pt-32 pb-24">
+    <div className="pb-24">
       {/* Hero */}
-      <section className="max-w-7xl mx-auto px-6 pb-20 border-b border-zinc-900">
-        <span className="text-xs font-semibold uppercase tracking-widest text-zinc-500">
-          Serviços & Capacidades
-        </span>
-        <h1 className="mt-4 text-4xl sm:text-6xl font-semibold tracking-tight text-white max-w-3xl leading-tight">
-          Digital solutions built around your business.
-        </h1>
-        <p className="mt-6 text-lg text-zinc-400 max-w-2xl leading-relaxed">
-          Estruturamos cada entrega de acordo com a maturidade e os objetivos da sua empresa — da presença institucional à engenharia de sistemas sob medida.
-        </p>
+      <section className="relative pt-32 pb-20 border-b border-white/[0.06] overflow-hidden">
+        <div className="absolute inset-0 bg-tech-grid pointer-events-none" />
+        <div className="absolute top-0 right-1/4 w-[480px] h-[480px] bg-sky-500/[0.07] rounded-full blur-[120px] pointer-events-none" />
+
+        <div className="relative max-w-7xl mx-auto px-6">
+          <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-sky-400/20 bg-sky-950/20 text-xs tracking-widest uppercase text-sky-300/90 backdrop-blur-sm">
+            <span className="w-1.5 h-1.5 rounded-full bg-sky-400" />
+            Serviços & Capacidades
+          </div>
+          <h1 className="mt-6 text-4xl sm:text-6xl font-semibold tracking-tight max-w-3xl leading-[1.1] bg-gradient-to-b from-white via-zinc-100 to-zinc-400 bg-clip-text text-transparent">
+            Digital solutions built around your business.
+          </h1>
+          <p className="mt-6 text-lg text-zinc-400 max-w-2xl leading-relaxed">
+            Estruturamos cada entrega de acordo com a maturidade e os objetivos da sua empresa — da presença institucional à engenharia de sistemas sob medida.
+          </p>
+        </div>
       </section>
 
       {/* Lista detalhada de categorias */}
-      <section className="max-w-7xl mx-auto px-6 divide-y divide-zinc-900">
+      <section className="max-w-7xl mx-auto px-6 divide-y divide-white/[0.06]">
         {serviceCategories.map((srv, index) => (
           <div key={srv.id} id={srv.id} className="py-20 scroll-mt-24">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
               <div className="lg:col-span-5 space-y-4">
-                <span className="text-xs font-mono text-zinc-500">0{index + 1}</span>
+                <span className="text-xs font-mono text-sky-400">0{index + 1}</span>
                 <h2 className="text-2xl sm:text-3xl font-semibold text-white">{srv.title}</h2>
                 <p className="text-zinc-300 font-medium">{srv.tagline}</p>
                 <p className="text-sm text-zinc-400 leading-relaxed pt-2">{srv.whatIs}</p>
                 <div className="pt-4">
                   <Link
                     href="/contato"
-                    className="inline-block px-6 py-3 bg-zinc-100 text-zinc-950 text-xs font-semibold uppercase tracking-wider hover:bg-white transition-colors rounded-sm"
+                    className="inline-block px-6 py-3 bg-gradient-to-b from-white to-zinc-200 text-zinc-950 text-xs font-semibold uppercase tracking-wider hover:to-white transition-all rounded-sm shadow-[0_0_20px_rgba(255,255,255,0.12)]"
                   >
                     Solicitar orçamento
                   </Link>
@@ -96,36 +102,36 @@ export default function ServicosPage() {
               </div>
 
               <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <div className="p-6 border border-zinc-800/80 bg-zinc-900/20">
-                  <h3 className="text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+                <div className="p-6 premium-card rounded-sm">
+                  <h3 className="text-xs font-semibold uppercase tracking-wider text-sky-400/90 mb-2">
                     Para quem é indicado
                   </h3>
                   <p className="text-sm text-zinc-400 leading-relaxed">{srv.forWhom}</p>
                 </div>
 
-                <div className="p-6 border border-zinc-800/80 bg-zinc-900/20">
-                  <h3 className="text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+                <div className="p-6 premium-card rounded-sm">
+                  <h3 className="text-xs font-semibold uppercase tracking-wider text-sky-400/90 mb-2">
                     Problemas que resolve
                   </h3>
                   <p className="text-sm text-zinc-400 leading-relaxed">{srv.problemsSolved}</p>
                 </div>
 
-                <div className="p-6 border border-zinc-800/80 bg-zinc-900/20">
-                  <h3 className="text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-3">
+                <div className="p-6 premium-card rounded-sm">
+                  <h3 className="text-xs font-semibold uppercase tracking-wider text-sky-400/90 mb-3">
                     Entregáveis principais
                   </h3>
                   <ul className="space-y-2">
                     {srv.deliverables.map((item) => (
-                      <li key={item} className="text-sm text-zinc-400 flex items-start gap-2">
-                        <Check size={16} className="text-zinc-200 shrink-0 mt-0.5" />
+                      <li key={item} className="text-sm text-zinc-300 flex items-start gap-2">
+                        <Check size={16} className="text-sky-400 shrink-0 mt-0.5" />
                         <span>{item}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
 
-                <div className="p-6 border border-zinc-800/80 bg-zinc-900/20">
-                  <h3 className="text-xs font-semibold uppercase tracking-wider text-zinc-300 mb-2">
+                <div className="p-6 premium-card rounded-sm">
+                  <h3 className="text-xs font-semibold uppercase tracking-wider text-sky-400/90 mb-2">
                     Como contratar
                   </h3>
                   <p className="text-sm text-zinc-400 leading-relaxed">{srv.howToHire}</p>
