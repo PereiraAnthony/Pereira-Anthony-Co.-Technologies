@@ -5,7 +5,7 @@ export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // Troque pelo seu domínio oficial quando publicar
-  const baseUrl = 'https://pereiraanthony.com';
+  const baseUrl = 'https://pereiraanthony.github.io/Pereira-Anthony-Co.-Technologies';
 
   const staticRoutes = [
     { url: `${baseUrl}/`, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: 1.0 },
