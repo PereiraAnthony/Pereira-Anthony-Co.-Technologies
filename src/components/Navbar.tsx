@@ -39,7 +39,7 @@ export default function Navbar() {
         <Link href="/" className="flex items-center gap-3 group">
           <div className="w-9 h-9 rounded-sm border border-slate-600/60 bg-gradient-to-br from-slate-800 to-zinc-950 overflow-hidden flex items-center justify-center shadow-inner group-hover:border-sky-400/50 transition-colors">
             <img
-              src="/monograma.png"
+            src="/Pereira-Anthony-Co.-Technologies/monograma.png"
               alt="Monograma Pereira Anthony Co."
               className="w-full h-full object-cover"
             />
