@@ -72,7 +72,7 @@ export default function HomePage() {
           <div className="w-[420px] h-[420px] md:w-[560px] md:h-[560px] border border-slate-700/30 bg-gradient-to-br from-slate-800/10 to-transparent rotate-12 flex items-center justify-center">
             <div className="w-[300px] h-[300px] md:w-[400px] md:h-[400px] border border-sky-400/15 -rotate-12 flex items-center justify-center backdrop-blur-[2px] overflow-hidden">
               <img
-                src="/monograma.png"
+               src="/Pereira-Anthony-Co.-Technologies/monograma.png"
                 alt=""
                 aria-hidden="true"
                 className="w-full h-full object-cover opacity-20 mix-blend-lighten select-none"
