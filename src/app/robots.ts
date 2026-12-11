@@ -3,7 +3,7 @@ import { MetadataRoute } from 'next';
 export const dynamic = 'force-static';
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = 'https://pereiraanthony.com';
+  const baseUrl = 'https://pereiraanthony.github.io/Pereira-Anthony-Co.-Technologies';
 
   return {
     rules: {
