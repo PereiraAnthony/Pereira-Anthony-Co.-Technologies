@@ -40,26 +40,32 @@ const steps = [
 
 export default function ProcessoPage() {
   return (
-    <div className="pt-32 pb-24">
-      <section className="max-w-5xl mx-auto px-6 pb-16 border-b border-zinc-900">
-        <span className="text-xs font-semibold uppercase tracking-widest text-zinc-500">
-          Metodologia
-        </span>
-        <h1 className="mt-4 text-4xl sm:text-5xl font-semibold tracking-tight text-white">
-          Processo de Desenvolvimento
-        </h1>
-        <p className="mt-4 text-lg text-zinc-400 max-w-2xl">
-          Um fluxo previsível e transparente para garantir que cada etapa seja validada com clareza antes de avançar.
-        </p>
+    <div className="pb-24">
+      <section className="relative pt-32 pb-16 border-b border-white/[0.06] overflow-hidden">
+        <div className="absolute inset-0 bg-tech-grid pointer-events-none" />
+        <div className="absolute top-0 right-1/4 w-[460px] h-[460px] bg-sky-500/[0.07] rounded-full blur-[120px] pointer-events-none" />
+
+        <div className="relative max-w-5xl mx-auto px-6">
+          <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-sky-400/20 bg-sky-950/20 text-xs tracking-widest uppercase text-sky-300/90 backdrop-blur-sm">
+            <span className="w-1.5 h-1.5 rounded-full bg-sky-400" />
+            Metodologia
+          </div>
+          <h1 className="mt-6 text-4xl sm:text-5xl font-semibold tracking-tight bg-gradient-to-b from-white via-zinc-100 to-zinc-400 bg-clip-text text-transparent">
+            Processo de Desenvolvimento
+          </h1>
+          <p className="mt-4 text-lg text-zinc-400 max-w-2xl">
+            Um fluxo previsível e transparente para garantir que cada etapa seja validada com clareza antes de avançar.
+          </p>
+        </div>
       </section>
 
       <section className="max-w-5xl mx-auto px-6 pt-16 space-y-6">
         {steps.map((item) => (
           <div
             key={item.num}
-            className="p-8 border border-zinc-800 bg-zinc-900/20 flex flex-col sm:flex-row gap-6 sm:items-start"
+            className="p-8 premium-card rounded-sm flex flex-col sm:flex-row gap-6 sm:items-start"
           >
-            <span className="text-2xl font-mono font-semibold text-zinc-500 shrink-0">
+            <span className="text-2xl font-mono font-semibold text-sky-400 shrink-0">
               {item.num}
             </span>
             <div>
@@ -72,7 +78,7 @@ export default function ProcessoPage() {
         <div className="pt-10 text-center">
           <Link
             href="/contato"
-            className="inline-block px-8 py-3.5 bg-zinc-100 text-zinc-950 font-medium text-sm hover:bg-white transition-colors rounded-sm"
+            className="inline-block px-8 py-3.5 bg-gradient-to-b from-white to-zinc-200 text-zinc-950 font-medium text-sm hover:to-white transition-all rounded-sm shadow-[0_0_25px_rgba(255,255,255,0.15)]"
           >
             Iniciar etapa de Discovery
           </Link>
