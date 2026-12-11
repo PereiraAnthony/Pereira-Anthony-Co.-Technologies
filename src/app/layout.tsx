@@ -77,10 +77,11 @@ export const metadata: Metadata = {
     description: 'Websites, sistemas web e experiências digitais sob medida.',
     images: ['/monograma.png'],
   },
-  icons: {
-    icon: '/monograma.png',
-    apple: '/monograma.png',
-  },
+icons: {
+  icon: '/Pereira-Anthony-Co.-Technologies/monograma.png',
+  shortcut: '/Pereira-Anthony-Co.-Technologies/monograma.png',
+  apple: '/Pereira-Anthony-Co.-Technologies/monograma.png',
+},
 };
 
 export default function RootLayout({
