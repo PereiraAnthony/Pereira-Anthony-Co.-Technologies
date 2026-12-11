@@ -46,24 +46,32 @@ const faqs = [
 
 export default function FaqPage() {
   return (
-    <div className="pt-32 pb-24">
-      <div className="max-w-4xl mx-auto px-6">
-        <span className="text-xs font-semibold uppercase tracking-widest text-zinc-500">
-          Dúvidas Frequentes
-        </span>
-        <h1 className="mt-4 text-4xl sm:text-5xl font-semibold tracking-tight text-white">
-          FAQ
-        </h1>
-        <p className="mt-4 text-zinc-400">
-          Respostas diretas sobre nossa forma de trabalho, propriedade intelectual e entregas.
-        </p>
+    <div className="pb-24">
+      <section className="relative pt-32 pb-12 border-b border-white/[0.06] overflow-hidden">
+        <div className="absolute inset-0 bg-tech-grid pointer-events-none" />
+        <div className="absolute top-0 left-1/3 w-[440px] h-[440px] bg-sky-500/[0.07] rounded-full blur-[120px] pointer-events-none" />
 
-        <div className="mt-14 divide-y divide-zinc-800 border-t border-b border-zinc-800">
+        <div className="relative max-w-4xl mx-auto px-6">
+          <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-sky-400/20 bg-sky-950/20 text-xs tracking-widest uppercase text-sky-300/90 backdrop-blur-sm">
+            <span className="w-1.5 h-1.5 rounded-full bg-sky-400" />
+            Dúvidas Frequentes
+          </div>
+          <h1 className="mt-6 text-4xl sm:text-5xl font-semibold tracking-tight bg-gradient-to-b from-white via-zinc-100 to-zinc-400 bg-clip-text text-transparent">
+            FAQ
+          </h1>
+          <p className="mt-4 text-zinc-400">
+            Respostas diretas sobre nossa forma de trabalho, propriedade intelectual e entregas.
+          </p>
+        </div>
+      </section>
+
+      <div className="max-w-4xl mx-auto px-6 pt-12">
+        <div className="divide-y divide-white/[0.06] border-t border-b border-white/[0.06]">
           {faqs.map((item) => (
             <details key={item.q} className="group py-6">
-              <summary className="flex items-center justify-between cursor-pointer list-none text-base sm:text-lg font-medium text-zinc-100 group-hover:text-white">
+              <summary className="flex items-center justify-between cursor-pointer list-none text-base sm:text-lg font-medium text-zinc-100 group-hover:text-sky-300 transition-colors">
                 <span>{item.q}</span>
-                <span className="text-zinc-500 group-open:rotate-45 transition-transform text-xl ml-4">
+                <span className="text-sky-400 group-open:rotate-45 transition-transform text-xl ml-4">
                   +
                 </span>
               </summary>
@@ -74,11 +82,11 @@ export default function FaqPage() {
           ))}
         </div>
 
-        <div className="mt-14 p-8 border border-zinc-800 bg-zinc-900/20 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="mt-14 p-8 premium-card rounded-sm flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-zinc-300">Ainda tem alguma dúvida específica sobre seu projeto?</p>
           <Link
             href="/contato"
-            className="px-6 py-2.5 bg-zinc-100 text-zinc-950 text-xs font-semibold uppercase tracking-wider hover:bg-white transition-colors rounded-sm"
+            className="px-6 py-2.5 bg-gradient-to-b from-white to-zinc-200 text-zinc-950 text-xs font-semibold uppercase tracking-wider hover:to-white transition-all rounded-sm shadow-[0_0_20px_rgba(255,255,255,0.12)]"
           >
             Falar conosco
           </Link>
