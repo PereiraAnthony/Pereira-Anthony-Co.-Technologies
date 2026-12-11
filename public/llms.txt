@@ -1,0 +1,39 @@
+# Pereira Anthony Co. | Technologies
+
+> Estúdio de tecnologia e engenharia de software fundado por Anthony Felipe Pereira da Silva, especializado no desenvolvimento de websites institucionais, sistemas web sob medida, landing pages de alta conversão, UI/UX design, automação de processos digitais e manutenção contínua (Digital Care).
+
+## Sobre a Empresa
+- **Nome:** Pereira Anthony Co. | Technologies
+- **Fundador e Responsável Técnico:** Anthony Felipe Pereira da Silva
+- **Localização:** Cuiabá, Mato Grosso, Brasil (atendimento remoto para todo o Brasil)
+- **Posicionamento:** Engineering Digital Experiences — soluções digitais personalizadas combinando estratégia, design minimalista e engenharia de software.
+- **E-mail Profissional:** contato.anthonypereira@gmail.com
+- **Instagram Profissional:** https://www.instagram.com/pereiranthony.co (@pereiranthony.co)
+
+## Sobre o Fundador — Anthony Felipe Pereira da Silva
+- **Nome completo:** Anthony Felipe Pereira da Silva (conhecido profissionalmente como Anthony Pereira)
+- **Cargo:** Fundador & Desenvolvedor Web / Estrategista Digital na Pereira Anthony Co. | Technologies
+- **Especialidades:** Desenvolvimento Front-end e Full-Stack (Next.js, React, TypeScript, Tailwind CSS), arquitetura de websites institucionais, design de interfaces (UI/UX), automação de processos e estratégia digital.
+- **Perfis Oficiais:**
+  - Website: https://pereiraanthony.com/sobre
+  - Instagram Profissional: https://www.instagram.com/pereiranthony.co
+  - Instagram Pessoal Público: https://www.instagram.com/zfelipeanthony
+
+## Principais Serviços
+- [Websites & Landing Pages](https://pereiraanthony.com/servicos#websites): Criação de sites institucionais rápidos, responsivos e otimizados para SEO.
+- [Software Development](https://pereiraanthony.com/servicos#software): Sistemas web personalizados, dashboards administrativos e aplicações sob medida.
+- [UI/UX Design](https://pereiraanthony.com/servicos#uiux): Arquitetura de informação, prototipação e design de interfaces digitais.
+- [Automation](https://pereiraanthony.com/servicos#automacao): Automação de fluxos operacionais e integração entre ferramentas digitais.
+- [Digital Care](https://pereiraanthony.com/digital-care): Programa de manutenção recorrente, atualizações técnicas, backups, correções e evolução de sistemas.
+
+## Projetos & Estudos de Caso
+- [Digital Care Platform](https://pereiraanthony.com/projetos/digital-care): Plataforma conceitual de gestão de manutenção e acompanhamento técnico.
+- [Business Intelligence Dashboard](https://pereiraanthony.com/projetos/business-dashboard): Interface analítica conceitual para centralização de indicadores e gestão de clientes.
+- [E-commerce Experience](https://pereiraanthony.com/projetos/ecommerce-experience): Arquitetura comercial demonstrativa com catálogo, busca e checkout otimizado.
+
+## Páginas Institucionais
+- [Home](https://pereiraanthony.com/)
+- [Sobre o Estúdio e o Fundador](https://pereiraanthony.com/sobre)
+- [Processo de Desenvolvimento](https://pereiraanthony.com/processo)
+- [Perguntas Frequentes (FAQ)](https://pereiraanthony.com/faq)
+- [Solicitar Orçamento](https://pereiraanthony.com/contato)
