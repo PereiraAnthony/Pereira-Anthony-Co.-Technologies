@@ -33,53 +33,57 @@ export default function ContatoPage() {
   };
 
   return (
-    <div className="pt-32 pb-24">
-      <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-16">
+    <div className="relative pb-24 overflow-hidden">
+      <div className="absolute inset-0 bg-tech-grid pointer-events-none" />
+      <div className="absolute top-12 right-1/4 w-[480px] h-[480px] bg-sky-500/[0.07] rounded-full blur-[120px] pointer-events-none" />
+
+      <div className="relative pt-32 max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-16">
         {/* Coluna Esquerda */}
         <div className="lg:col-span-5 space-y-6">
-          <span className="text-xs font-semibold uppercase tracking-widest text-zinc-500">
+          <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-sky-400/20 bg-sky-950/20 text-xs tracking-widest uppercase text-sky-300/90 backdrop-blur-sm">
+            <span className="w-1.5 h-1.5 rounded-full bg-sky-400" />
             Contato & Orçamentos
-          </span>
-          <h1 className="text-4xl font-semibold tracking-tight text-white">
+          </div>
+          <h1 className="text-4xl font-semibold tracking-tight bg-gradient-to-b from-white via-zinc-100 to-zinc-400 bg-clip-text text-transparent">
             Inicie uma conversa técnica.
           </h1>
           <p className="text-zinc-400 leading-relaxed text-sm">
             Preencha os detalhes básicos do seu projeto. Analisaremos sua necessidade e retornaremos com os próximos passos para uma reunião de alinhamento ou proposta.
           </p>
 
-        <div className="pt-6 border-t border-zinc-900 space-y-4 text-sm">
+          <div className="pt-6 border-t border-white/[0.06] space-y-4 text-sm">
             <div className="flex items-center gap-3 text-zinc-300">
-              <Mail size={16} className="text-zinc-500" />
-              <a href="mailto:contato.anthonypereira@gmail.com" className="hover:text-white">
+              <Mail size={16} className="text-sky-400" />
+              <a href="mailto:contato.anthonypereira@gmail.com" className="hover:text-sky-300 transition-colors">
                 contato.anthonypereira@gmail.com
               </a>
             </div>
             <div className="flex flex-col gap-2.5 pt-2 text-zinc-400">
               <a
-                href="https://www.instagram.com/pereiraanthony.co"
+                href="https://www.instagram.com/pereiranthony.co"
                 target="_blank"
                 rel="noreferrer"
-                className="hover:text-white transition-colors"
+                className="hover:text-sky-300 transition-colors"
               >
-                Instagram Profissional (@pereiraanthony.co) ↗
+                Instagram Profissional (@pereiranthony.co) ↗
               </a>
               <a
                 href="https://www.instagram.com/zfelipeanthony"
                 target="_blank"
                 rel="noreferrer"
-                className="hover:text-white transition-colors"
+                className="hover:text-sky-300 transition-colors"
               >
                 Instagram Pessoal (@zfelipeanthony) ↗
               </a>
             </div>
           </div>
-          </div>
+        </div>
 
         {/* Coluna Direita */}
         <div className="lg:col-span-7">
           {status === 'success' ? (
-            <div className="p-10 border border-zinc-700 bg-zinc-900/40 space-y-4">
-              <CheckCircle2 size={32} className="text-zinc-100" />
+            <div className="p-10 premium-card rounded-sm border-sky-400/30 space-y-4">
+              <CheckCircle2 size={32} className="text-sky-400" />
               <h2 className="text-2xl font-semibold text-white">
                 Solicitação recebida com sucesso.
               </h2>
@@ -91,7 +95,7 @@ export default function ContatoPage() {
               </p>
               <button
                 onClick={() => setStatus('idle')}
-                className="mt-4 text-xs underline text-zinc-400 hover:text-white"
+                className="mt-4 text-xs underline text-sky-400 hover:text-sky-300"
               >
                 Enviar outra solicitação
               </button>
@@ -99,7 +103,7 @@ export default function ContatoPage() {
           ) : (
             <form
               onSubmit={handleSubmit}
-              className="p-8 sm:p-10 border border-zinc-800 bg-zinc-900/20 space-y-6"
+              className="p-8 sm:p-10 premium-card rounded-sm space-y-6"
             >
               {/* Campo anti-spam oculto */}
               <input type="checkbox" name="botcheck" className="hidden" />
@@ -114,7 +118,7 @@ export default function ContatoPage() {
                     name="Nome"
                     required
                     placeholder="Seu nome completo"
-                    className="w-full px-4 py-3 bg-zinc-950 border border-zinc-800 text-sm text-white focus:outline-none focus:border-zinc-500"
+                    className="w-full px-4 py-3 bg-[#07090d]/90 border border-white/[0.08] rounded-sm text-sm text-white focus:outline-none focus:border-sky-400/50 transition-colors"
                   />
                 </div>
                 <div>
@@ -126,7 +130,7 @@ export default function ContatoPage() {
                     name="Empresa"
                     required
                     placeholder="Nome da empresa"
-                    className="w-full px-4 py-3 bg-zinc-950 border border-zinc-800 text-sm text-white focus:outline-none focus:border-zinc-500"
+                    className="w-full px-4 py-3 bg-[#07090d]/90 border border-white/[0.08] rounded-sm text-sm text-white focus:outline-none focus:border-sky-400/50 transition-colors"
                   />
                 </div>
               </div>
@@ -141,7 +145,7 @@ export default function ContatoPage() {
                     name="email"
                     required
                     placeholder="voce@empresa.com"
-                    className="w-full px-4 py-3 bg-zinc-950 border border-zinc-800 text-sm text-white focus:outline-none focus:border-zinc-500"
+                    className="w-full px-4 py-3 bg-[#07090d]/90 border border-white/[0.08] rounded-sm text-sm text-white focus:outline-none focus:border-sky-400/50 transition-colors"
                   />
                 </div>
                 <div>
@@ -153,7 +157,7 @@ export default function ContatoPage() {
                     name="Telefone"
                     required
                     placeholder="(00) 00000-0000"
-                    className="w-full px-4 py-3 bg-zinc-950 border border-zinc-800 text-sm text-white focus:outline-none focus:border-zinc-500"
+                    className="w-full px-4 py-3 bg-[#07090d]/90 border border-white/[0.08] rounded-sm text-sm text-white focus:outline-none focus:border-sky-400/50 transition-colors"
                   />
                 </div>
               </div>
@@ -165,7 +169,7 @@ export default function ContatoPage() {
                 <select
                   name="Tipo_de_Projeto"
                   required
-                  className="w-full px-4 py-3 bg-zinc-950 border border-zinc-800 text-sm text-white focus:outline-none focus:border-zinc-500"
+                  className="w-full px-4 py-3 bg-[#07090d]/90 border border-white/[0.08] rounded-sm text-sm text-white focus:outline-none focus:border-sky-400/50 transition-colors"
                 >
                   <option value="Website Institucional / Landing Page">Website Institucional / Landing Page</option>
                   <option value="Sistema Web / Dashboard">Sistema Web / Dashboard</option>
@@ -184,7 +188,7 @@ export default function ContatoPage() {
                   required
                   rows={4}
                   placeholder="Descreva brevemente o objetivo, funcionalidades desejadas ou problema que precisa resolver..."
-                  className="w-full px-4 py-3 bg-zinc-950 border border-zinc-800 text-sm text-white focus:outline-none focus:border-zinc-500"
+                  className="w-full px-4 py-3 bg-[#07090d]/90 border border-white/[0.08] rounded-sm text-sm text-white focus:outline-none focus:border-sky-400/50 transition-colors"
                 />
               </div>
 
@@ -195,7 +199,7 @@ export default function ContatoPage() {
                   </label>
                   <select
                     name="Orcamento"
-                    className="w-full px-4 py-3 bg-zinc-950 border border-zinc-800 text-sm text-zinc-300 focus:outline-none focus:border-zinc-500"
+                    className="w-full px-4 py-3 bg-[#07090d]/90 border border-white/[0.08] rounded-sm text-sm text-zinc-300 focus:outline-none focus:border-sky-400/50 transition-colors"
                   >
                     <option value="Não informado">Prefiro definir após escopo</option>
                     <option value="Até R$ 1.000">Até R$ 1.000</option>
@@ -212,7 +216,7 @@ export default function ContatoPage() {
                     type="text"
                     name="Prazo"
                     placeholder="Ex: 30 dias, próximo trimestre..."
-                    className="w-full px-4 py-3 bg-zinc-950 border border-zinc-800 text-sm text-white focus:outline-none focus:border-zinc-500"
+                    className="w-full px-4 py-3 bg-[#07090d]/90 border border-white/[0.08] rounded-sm text-sm text-white focus:outline-none focus:border-sky-400/50 transition-colors"
                   />
                 </div>
               </div>
@@ -227,7 +231,7 @@ export default function ContatoPage() {
               <button
                 type="submit"
                 disabled={status === 'loading'}
-                className="w-full sm:w-auto px-8 py-3.5 bg-zinc-100 text-zinc-950 font-medium text-sm hover:bg-white transition-colors rounded-sm disabled:opacity-50"
+                className="w-full sm:w-auto px-8 py-3.5 bg-gradient-to-b from-white to-zinc-200 text-zinc-950 font-medium text-sm hover:to-white transition-all rounded-sm shadow-[0_0_25px_rgba(255,255,255,0.15)] disabled:opacity-50"
               >
                 {status === 'loading' ? 'Enviando...' : 'Enviar solicitação'}
               </button>
