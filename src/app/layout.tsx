@@ -7,7 +7,7 @@ import Footer from '@/components/Footer';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://pereiraanthony.com'),
+  metadataBase: new URL('https://pereiraanthony.github.io/Pereira-Anthony-Co.-Technologies/'),
   title: {
     default: 'Pereira Anthony Co. | Technologies — Anthony Felipe Pereira da Silva',
     template: '%s | Pereira Anthony Co. Technologies',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   authors: [
     {
       name: 'Anthony Felipe Pereira da Silva',
-      url: 'https://pereiraanthony.com/sobre',
+      url: 'https://pereiraanthony.github.io/Pereira-Anthony-Co.-Technologies/sobre',
     },
   ],
   creator: 'Anthony Felipe Pereira da Silva',
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     title: 'Pereira Anthony Co. | Technologies — Engineering Digital Experiences',
     description:
       'Estúdio tecnológico fundado por Anthony Felipe Pereira da Silva. Desenvolvemos websites, sistemas e experiências digitais sob medida.',
-    url: 'https://pereiraanthony.com',
+    url: 'https://pereiraanthony.github.io/Pereira-Anthony-Co.-Technologies/',
     siteName: 'Pereira Anthony Co. | Technologies',
     type: 'website',
     locale: 'pt_BR',
@@ -95,12 +95,12 @@ export default function RootLayout({
         '@type': 'Person',
         '@id': 'https://pereiraanthony.com/#founder',
         name: 'Anthony Felipe Pereira da Silva',
-        alternateName: ['Anthony Pereira', 'zfelipeanthony', 'Pereira Anthony'],
+        alternateName: ['Anthony Pereira', 'zfelipeanthony', 'Pereira Anthony', 'Anthony Felipe', 'Anthony Felipe Pereira da Silva'],
         jobTitle: 'Founder & Lead Digital Developer',
         description:
           'Fundador da Pereira Anthony Co. | Technologies, desenvolvedor web, designer de interfaces e estrategista digital focado na criação de websites, sistemas e soluções digitais sob medida.',
-        url: 'https://pereiraanthony.com/sobre',
-        image: 'https://pereiraanthony.com/monograma.png',
+        url: 'https://pereiraanthony.github.io/Pereira-Anthony-Co.-Technologies/sobre',
+        image: 'https://pereiraanthony.github.io/Pereira-Anthony-Co.-Technologies/monograma.png',
         email: 'contato.anthonypereira@gmail.com',
         address: {
           '@type': 'PostalAddress',
@@ -109,7 +109,7 @@ export default function RootLayout({
           addressCountry: 'BR',
         },
         worksFor: {
-          '@id': 'https://pereiraanthony.com/#organization',
+          '@id': 'https://pereiraanthony.github.io/Pereira-Anthony-Co.-Technologies/',
         },
         sameAs: [
           'https://www.instagram.com/zfelipeanthony',
@@ -127,16 +127,16 @@ export default function RootLayout({
       },
       {
         '@type': 'ProfessionalService',
-        '@id': 'https://pereiraanthony.com/#organization',
+        '@id': 'https://pereiraanthony.github.io/Pereira-Anthony-Co.-Technologies/',
         name: 'Pereira Anthony Co. | Technologies',
-        alternateName: ['Pereira Anthony Co.', 'pereiranthony.co'],
+        alternateName: ['Pereira Anthony Co.', 'pereiranthony.co', 'pereira anthony co', 'PereiraAnthony Co', 'Pereira Anthony co'],
         description:
           'Estúdio tecnológico fundado por Anthony Felipe Pereira da Silva, dedicado ao desenvolvimento de websites institucionais, sistemas web sob medida, UI/UX design, automação de processos e manutenção digital (Digital Care).',
-        url: 'https://pereiraanthony.com',
-        logo: 'https://pereiraanthony.com/monograma.png',
+        url: 'https://pereiraanthony.github.io/Pereira-Anthony-Co.-Technologies/',
+        logo: 'https://pereiraanthony.github.io/Pereira-Anthony-Co.-Technologies/monograma.png',
         email: 'contato.anthonypereira@gmail.com',
         founder: {
-          '@id': 'https://pereiraanthony.com/#founder',
+          '@id': 'https://pereiraanthony.github.io/Pereira-Anthony-Co.-Technologies/',
         },
         address: {
           '@type': 'PostalAddress',
