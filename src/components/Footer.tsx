@@ -19,7 +19,7 @@ export default function Footer() {
             <div className="flex items-center gap-3">
               <div className="w-9 h-9 rounded-sm border border-slate-600/60 bg-zinc-900 overflow-hidden flex items-center justify-center shrink-0">
                 <img
-                  src="/monograma.png"
+                 src="/Pereira-Anthony-Co.-Technologies/monograma.png"
                   alt="Monograma Pereira Anthony Co."
                   className="w-full h-full object-cover"
                 />
