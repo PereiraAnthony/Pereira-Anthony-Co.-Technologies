@@ -21,7 +21,7 @@ export const projectsData: Project[] = [
     subtitle: 'Digital maintenance & care platform',
     category: 'Software',
     shortDescription: 'Plataforma conceitual para monitoramento, gestão de manutenção contínua e histórico de solicitações digitais.',
-    demoUrl: '', // <-- COLE O LINK AQUI QUANDO ESTIVER PRONTO
+    demoUrl: 'https://pereiraanthony.github.io/Pereira-Digital-Care/', // <-- COLE O LINK AQUI QUANDO ESTIVER PRONTO
     isConcept: true,
     technologies: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Dashboard UI'],
     context: 'Empresas frequentemente perdem visibilidade sobre o status técnico, atualizações e saúde de seus ativos digitais após o lançamento.',
